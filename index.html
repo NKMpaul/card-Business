@@ -38,38 +38,44 @@
         text-decoration: underline;
 
       }
-      .card{
-        margin: 0 auto;
+      .card {
+        margin: 100px auto; 
         width: 400px;
         background-color: white;
         border-radius: 8px;
         line-height: 25px;
-      }
-      .hero {
-        background: no-repeat center center / cover url(resources/hero-image-1.jpg);
-        width: 100%;
-        height: 300px;
-        border-radius: 8px;       
-      }
-      .white_overlay{
-        position: absolute;
-        top: 35%;
-        left: 37%;
-        max-width: 400px;
+        position: relative; 
+        overflow: hidden;    
       }
 
-      hr{
-        border:  none;
-        background: #F2F5F9;
-        height: 1px;
-        margin: 20px 0;
+      .hero {
+        width: 100%;
+        height: 250px;   
+        display: block;
+        object-fit: cover;
       }
-      .avatar{
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        margin-top: 16px;
-      }
+
+    .white_overlay {
+      position: absolute;
+      top: 190px;      
+      left: 0;        
+      width: 100%;   
+      height: 70px;
+      z-index: 1;
+    }
+
+    hr{
+      border:  none;
+      background: #F2F5F9;
+      height: 1.5px;
+      margin: 20px 0;
+    }
+    .avatar{
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 16px;
+    }
       
     .titre{
       font-size: 1.5rem;
